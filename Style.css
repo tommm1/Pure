@@ -1,0 +1,19 @@
+Body {
+    background-color: #000000;
+}
+h1{
+    color: #ff0000;
+}
+
+.mybox {
+    width: 1920px;
+    height: 1080px;
+    background-image: url("img/Hunter\ X\ Hunter\ GIF.gif");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+a {
+    color: #00ffc8;
+    text-decoration: none;
+}
